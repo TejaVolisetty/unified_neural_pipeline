@@ -1,0 +1,16 @@
+[
+  {
+    "speaker": "Target",
+    "start": 0.45,
+    "end": 5.62,
+    "text": "Hello, how are you?",
+    "confidence": 0.97
+  },
+  {
+    "speaker": "Speaker_B",
+    "start": 5.63,
+    "end": 10.25,
+    "text": "I'm doing well, thank you.",
+    "confidence": 0.95
+  }
+]
